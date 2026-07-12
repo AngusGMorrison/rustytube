@@ -4,3 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+email_address = { workspace = true }
+httpserver = { workspace = true }
+secrecy = { workspace = true }
+thiserror = { workspace = true }
+tracing-subscriber = { workspace = true }
+uuid = { workspace = true }

@@ -41,9 +41,9 @@ backend/<name>/
 └── src/
     ├── lib.rs                   # declares pub mod adapters; pub mod domain;
     ├── main.rs                  # thin entrypoint, delegates to lib
-    ├── domain.rs                # declares pub mod model; pub mod ports;
+    ├── domain.rs                # declares pub mod models; pub mod ports;
     ├── domain/
-    │   ├── model.rs             # entities and value objects
+    │   ├── models.rs            # entities and value objects
     │   ├── ports.rs             # declares pub mod inbound; pub mod outbound;
     │   └── ports/
     │       ├── inbound.rs       # driving ports (use-case traits)
